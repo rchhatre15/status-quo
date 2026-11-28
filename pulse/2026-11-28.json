@@ -1,0 +1,47 @@
+{
+  "date_local": "2026-11-28",
+  "as_of_close": {
+    "BTC": "2026-11-28",
+    "VOO": "2026-11-27"
+  },
+  "assets": {
+    "BTC": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "USD",
+      "price": 59386.36,
+      "currency": "USD",
+      "changes_pct": {
+        "1d": -0.8,
+        "1w": -1.18,
+        "1m": -23.64,
+        "6m": -19.48,
+        "1y": -34.68,
+        "5y": 3.73
+      },
+      "note": "Changes use last available daily close; if markets were closed on the exact target day, we use the closest prior trading day."
+    },
+    "VOO": {
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "unit": "USD",
+      "price": 669.79,
+      "currency": "USD",
+      "changes_pct": {
+        "1d": 1.66,
+        "1w": 5.39,
+        "1m": -5.65,
+        "6m": -3.17,
+        "1y": 8.41,
+        "5y": 70.2
+      },
+      "note": "Changes use last available daily close; if markets were closed on the exact target day, we use the closest prior trading day."
+    },
+    "GOLD": {
+      "error": "no_data",
+      "ticker": "XAUUSD=X",
+      "name": "Gold spot (XAU/USD)",
+      "unit": "USD/oz"
+    }
+  }
+}
